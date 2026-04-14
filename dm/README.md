@@ -142,7 +142,6 @@ dm/
 ├── docs/
 │   ├── product_vision.md      # Продуктовое видение (13-пунктный canvas)
 │   ├── report_urpo.md         # Отчёт УРПО
-│   └── report_pi.md           # Отчёт ПИ
 ├── docker-compose.yml         # 6 сервисов
 ├── Dockerfile                 # Python 3.11-slim, PYTHONPATH=/app
 ├── prometheus.yml             # Конфигурация Prometheus
@@ -154,4 +153,3 @@ dm/
 
 - [Продуктовое видение](docs/product_vision.md)
 - [Отчёт УРПО](docs/report_urpo.md)
-- [Отчёт ПИ](docs/report_pi.md)
