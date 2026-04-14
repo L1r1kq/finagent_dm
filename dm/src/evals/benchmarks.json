@@ -1,0 +1,75 @@
+[
+  {
+    "id": "bench_001",
+    "name": "AAPL basic analysis",
+    "query": "Проанализируй AAPL",
+    "expected_ticker": "AAPL",
+    "expected_sections": ["Новостной фон", "Рыночные данные", "анализ", "рекомендация"],
+    "max_latency_ms": 60000,
+    "description": "Базовый тест: полный анализ Apple"
+  },
+  {
+    "id": "bench_002",
+    "name": "MSFT natural language",
+    "query": "Что происходит с Microsoft?",
+    "expected_ticker": "MSFT",
+    "expected_sections": ["Новостной фон", "Рыночные данные"],
+    "max_latency_ms": 60000,
+    "description": "Тест извлечения тикера из естественного языка"
+  },
+  {
+    "id": "bench_003",
+    "name": "TSLA by name",
+    "query": "Стоит ли покупать Tesla?",
+    "expected_ticker": "TSLA",
+    "expected_sections": ["рекомендация"],
+    "max_latency_ms": 60000,
+    "description": "Тест: распознавание компании по имени"
+  },
+  {
+    "id": "bench_004",
+    "name": "NVDA direct ticker",
+    "query": "NVDA",
+    "expected_ticker": "NVDA",
+    "expected_sections": ["Рыночные данные"],
+    "max_latency_ms": 60000,
+    "description": "Тест: прямой ввод тикера"
+  },
+  {
+    "id": "bench_005",
+    "name": "GOOGL analysis",
+    "query": "Как дела у Google?",
+    "expected_ticker": "GOOGL",
+    "expected_sections": ["Новостной фон", "анализ"],
+    "max_latency_ms": 60000,
+    "description": "Тест: распознавание Google -> GOOGL"
+  },
+  {
+    "id": "bench_ticker_001",
+    "name": "Ticker extraction: direct",
+    "type": "ticker_extraction",
+    "query": "AAPL",
+    "expected_ticker": "AAPL"
+  },
+  {
+    "id": "bench_ticker_002",
+    "name": "Ticker extraction: sentence",
+    "type": "ticker_extraction",
+    "query": "Проанализируй акции MSFT на текущий момент",
+    "expected_ticker": "MSFT"
+  },
+  {
+    "id": "bench_ticker_003",
+    "name": "Ticker extraction: company name RU",
+    "type": "ticker_extraction",
+    "query": "Что происходит с Tesla?",
+    "expected_ticker": "TSLA"
+  },
+  {
+    "id": "bench_ticker_004",
+    "name": "Ticker extraction: company name EN",
+    "type": "ticker_extraction",
+    "query": "How is Apple doing?",
+    "expected_ticker": "AAPL"
+  }
+]
